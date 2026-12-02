@@ -6,7 +6,7 @@ A complete e-commerce application built with React and Redux, created while lear
 ![Express](https://img.shields.io/badge/Express-4.18.x-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## 🎯 Project Overview
+## Project Overview
 
 This is a frontend e-commerce web application inspired by Myntra, built as a learning project to understand React, Redux Toolkit, and web development. The application allows users to browse products, add items to cart, manage wishlist, and view product details.
 
@@ -156,7 +156,7 @@ npm install
 npm install react-router-dom react-redux @reduxjs/toolkit react-icons bootstrap
 ```
 
-## ▶️ Running the Application
+## Running the Application
 
 ### Start the Backend Server
 ```bash
@@ -175,7 +175,7 @@ App runs on: http://localhost:5173 (or 5174)
 ### Access the Application
 Open your browser and navigate to: http://localhost:5173
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Products API
 ```
@@ -209,7 +209,7 @@ PUT /items/:id - Update a product
 }
 ```
 
-## 🎯 Redux State Management
+## Redux State Management
 
 ### Store Structure
 ```javascript
@@ -246,40 +246,40 @@ PUT /items/:id - Update a product
 - `markFetchingStarted` - Show loading
 - `markFetchingFinished` - Hide loading
 
-## 📚 What I Learned
+## What I Learned
 
 ### React Concepts
-✅ Component lifecycle
-✅ Hooks (useState, useEffect, custom hooks)
-✅ Props and state management
-✅ Conditional rendering
-✅ Event handling
-✅ Forms and inputs
+- ✅ Component lifecycle
+- ✅ Hooks (useState, useEffect, custom hooks)
+- ✅ Props and state management
+- ✅ Conditional rendering
+- ✅ Event handling
+- ✅ Forms and inputs
 
 ### Redux Concepts
-✅ Store configuration
-✅ Slices and reducers
-✅ Actions and action creators
-✅ useSelector and useDispatch
-✅ State immutability
-✅ Async actions with Redux Thunk
+- ✅ Store configuration
+- ✅ Slices and reducers
+- ✅ Actions and action creators
+- ✅ useSelector and useDispatch
+- ✅ State immutability
+- ✅ Async actions with Redux Thunk
 
 ### Backend Concepts
-✅ REST API design
-✅ Express.js routing
-✅ Middleware
-✅ File system operations
-✅ Error handling
-✅ CORS
+- ✅ REST API design
+- ✅ Express.js routing
+- ✅ Middleware
+- ✅ File system operations
+- ✅ Error handling
+- ✅ CORS
 
 ### Full Stack Concepts
-✅ Client-server architecture
-✅ API integration
-✅ Environment variables
-✅ Error handling
-✅ Loading states
+- ✅ Client-server architecture
+- ✅ API integration
+- ✅ Environment variables
+- ✅ Error handling
+- ✅ Loading states
 
-## 🚀 Deployment on Vercel
+## Deployment on Vercel
 
 ### Deploy Frontend
 1. Push your code to GitHub
@@ -299,7 +299,7 @@ For backend deployment, you can use:
 - Heroku
 - AWS EC2
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Prashant Sir** - For the amazing course and guidance
 - **React Team** - For the incredible library
@@ -307,11 +307,11 @@ For backend deployment, you can use:
 - **Myntra** - For design inspiration
 - **Open Source Community** - For all the tools and libraries
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License.
 
-## 🤝 Contributing
+## Contributing
 
 This is a learning project, but contributions are welcome:
 
